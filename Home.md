@@ -4,6 +4,15 @@ The official hosted saas version is available at [Firework.com](http://firework.
 
 This is the wiki homepage for the open source version.
 
+
+## Wiki Pages
+
+* [[Host a Firework Server]]
+* [[Develop Firework]]
+* [[Connecting to Mongo Database]]
+
+## Overview
+
 The platform consists of 2 main parts:
 
 * Realtime Dashboard
@@ -23,12 +32,6 @@ Items can be added manually or automatically via the inbound API.
 
 Integration to services such as Zapier enable realtime logging of hundreds of upstream applications.
 
-
-## Further Documentation
-
-* Host a Firework Server
-* [[Develop Firework]]
-* Connecting to Mongo Database
 
 
 ## Get in Contact
