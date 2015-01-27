@@ -1,5 +1,3 @@
-## Host Firework
-
 To host a test or production version of Firework follow the instructions below:
 
 ### Linux Hosting
