@@ -1,3 +1,5 @@
+## Generic Mac, Linux Development Setup
+
 You can also easily develop on your Mac, Linux machine, or Windows machine.
 
 The generic installation process is:
@@ -14,10 +16,17 @@ Start Meteor:
 meteor
 ```
 
+Browse to the Firework dashboard:
+
+```
+http://localhost:3000
+```
+
 Yup, it's generally that simple.
 
+*** 
 
-## Wed IDE Development
+## Wed IDE Development Setup
 
 We tend to use Nitrous.io and Cloud9 virtual machines to develop Firework as they provide great web development environments backed by linux servers.
  
