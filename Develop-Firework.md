@@ -1,6 +1,9 @@
 ## Develop Firework
 
-We use Nitrous.io and Cloud9 to develop Firework, they provide great web development environments backed by linux servers:
+You can also easily develop on your Mac, Linux machine, or Windows machine.
+
+We tend to use Nitrous.io and Cloud9 virtual machines to develop Firework as they provide great web development environments backed by linux servers.
+ 
 
 ### Nitrous.io Web IDE
 
