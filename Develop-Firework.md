@@ -10,6 +10,13 @@ The generic installation process is:
 curl https://install.meteor.com/ | sh
 ```
 
+Clone the repo to your development machine/vm.
+Note: Fork then clone if you want to develop your own version
+
+```
+git clone git@github.com:JeremyNevill/firework.git
+```
+
 Start Meteor:
 
 ```
