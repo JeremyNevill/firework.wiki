@@ -1,6 +1,3 @@
-Firework
-========
-
 Firework is a Realtime Logging and Analytics Platform written using [Meteor](https://www.meteor.com) and [MongoDb](http://www.mongodb.com).
 
 The official hosted saas version is available at [Firework.com](http://firework.com), the open source versions available to clone/fork on [Github](https://github.com/JeremyNevill/firework).  
