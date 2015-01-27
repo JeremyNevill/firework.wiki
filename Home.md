@@ -27,7 +27,7 @@ Integration to services such as Zapier enable realtime logging of hundreds of up
 ## Further Documentation
 
 * Host a Firework Server
-* Develop Firework
+* [[Develop Firework]]
 * Connecting to Mongo Database
 
 
