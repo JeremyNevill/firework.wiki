@@ -1,5 +1,24 @@
 You can also easily develop on your Mac, Linux machine, or Windows machine.
 
+The generic installation process is:
+
+[Install Meteor](https://www.meteor.com/install)
+
+```
+curl https://install.meteor.com/ | sh
+```
+
+Start Meteor:
+
+```
+meteor
+```
+
+Yup, it's generally that simple.
+
+
+## Wed IDE Development
+
 We tend to use Nitrous.io and Cloud9 virtual machines to develop Firework as they provide great web development environments backed by linux servers.
  
 
